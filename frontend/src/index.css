@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-ink text-text font-sans antialiased; font-feature-settings: "ss01", "cv11"; }
+  ::selection { background: #1c3a2f; }
+  :focus-visible { outline: 2px solid #58b08f; outline-offset: 2px; border-radius: 4px; }
+  * { scrollbar-width: thin; scrollbar-color: #323936 transparent; }
+}
+
+@layer components {
+  .input { @apply w-full rounded-md border border-line bg-ink px-3 py-2 text-sm text-text placeholder:text-faint
+    focus:border-emerald focus:outline-none; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-3.5 py-2 text-sm font-medium transition-colors
+    disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-emerald text-ink hover:bg-emerald-soft; }
+  .btn-ghost { @apply btn border border-line text-text hover:bg-raised; }
+  .btn-danger { @apply btn border border-danger/40 text-danger hover:bg-danger-dim; }
+}
+
+@keyframes settle { from { opacity: 0; transform: translateX(8px); } to { opacity: 1; transform: none; } }
+@keyframes rise { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.panel-in { animation: settle 160ms ease-out; }
+.step-in { animation: rise 140ms ease-out; }
+@media (prefers-reduced-motion: reduce) { .panel-in, .step-in { animation: none; } * { transition: none !important; } }

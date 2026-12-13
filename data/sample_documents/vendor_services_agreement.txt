@@ -1,0 +1,16 @@
+VENDOR SERVICES AGREEMENT
+
+1. Term and Termination
+This Agreement begins on January 1, 2025 and continues for 36 months. Either party may terminate this Agreement with 60 days written notice.
+
+2. Payment Terms
+The Client shall pay all undisputed invoices within 30 days of receipt. Late payments accrue interest at 1.5 percent per month.
+
+3. Service Levels
+The Vendor shall maintain 99.9 percent monthly uptime for the hosted platform. If uptime falls below 99.0 percent in any month, the Client receives a 10 percent service credit.
+
+4. Confidentiality
+Each party must keep Confidential Information secret for 5 years after termination. The Vendor must not disclose Client data to any third party without written consent.
+
+5. Data Breach Notification
+The Vendor must notify the Client within 72 hours of discovering a security incident affecting Client data.

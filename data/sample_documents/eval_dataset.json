@@ -1,0 +1,192 @@
+{
+  "description": "Chunk-level relevance = chunk from a listed document containing an evidence snippet.",
+  "cases": [
+    {
+      "id": "q01",
+      "question": "How long does the vendor have to notify the client of a security incident?",
+      "relevant_documents": [
+        "vendor_services_agreement.txt"
+      ],
+      "evidence": [
+        "within 72 hours"
+      ],
+      "expected_answer_contains": [
+        "72 hours"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "q02",
+      "question": "What monthly uptime must the vendor maintain?",
+      "relevant_documents": [
+        "vendor_services_agreement.txt"
+      ],
+      "evidence": [
+        "99.9 percent monthly uptime"
+      ],
+      "expected_answer_contains": [
+        "99.9"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "q03",
+      "question": "Within how many days must the client pay undisputed invoices?",
+      "relevant_documents": [
+        "vendor_services_agreement.txt"
+      ],
+      "evidence": [
+        "within 30 days of receipt"
+      ],
+      "expected_answer_contains": [
+        "30 days"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "q04",
+      "question": "How many days of paid annual leave do full-time employees receive?",
+      "relevant_documents": [
+        "employee_handbook.txt"
+      ],
+      "evidence": [
+        "25 days of paid annual leave"
+      ],
+      "expected_answer_contains": [
+        "25 days"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "q05",
+      "question": "How many days per week may employees work remotely?",
+      "relevant_documents": [
+        "employee_handbook.txt"
+      ],
+      "evidence": [
+        "up to 3 days per week"
+      ],
+      "expected_answer_contains": [
+        "3 days"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "q06",
+      "question": "What encryption standard is required for confidential data at rest?",
+      "relevant_documents": [
+        "information_security_policy.txt"
+      ],
+      "evidence": [
+        "AES-256"
+      ],
+      "expected_answer_contains": [
+        "AES-256"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "q07",
+      "question": "How quickly must security incidents be reported to the Security Operations Center?",
+      "relevant_documents": [
+        "information_security_policy.txt"
+      ],
+      "evidence": [
+        "within 24 hours of discovery"
+      ],
+      "expected_answer_contains": [
+        "24 hours"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "q08",
+      "question": "What is the hotel cost cap per night?",
+      "relevant_documents": [
+        "employee_handbook.txt"
+      ],
+      "evidence": [
+        "200 dollars per night"
+      ],
+      "expected_answer_contains": [
+        "200 dollars"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "q09",
+      "question": "How many weeks of paid parental leave do primary caregivers receive?",
+      "relevant_documents": [
+        "employee_handbook.txt"
+      ],
+      "evidence": [
+        "16 weeks of paid parental leave"
+      ],
+      "expected_answer_contains": [
+        "16 weeks"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "q10",
+      "question": "For how long must each party keep confidential information secret after termination?",
+      "relevant_documents": [
+        "vendor_services_agreement.txt"
+      ],
+      "evidence": [
+        "for 5 years after termination"
+      ],
+      "expected_answer_contains": [
+        "5 years"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "q11",
+      "question": "How often must employees complete security awareness training?",
+      "relevant_documents": [
+        "information_security_policy.txt"
+      ],
+      "evidence": [
+        "annually"
+      ],
+      "expected_answer_contains": [
+        "annually"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "q12",
+      "question": "What are the security incident reporting deadlines in the vendor agreement and the security policy?",
+      "relevant_documents": [
+        "vendor_services_agreement.txt",
+        "information_security_policy.txt"
+      ],
+      "evidence": [
+        "within 72 hours",
+        "within 24 hours of discovery"
+      ],
+      "expected_answer_contains": [
+        "72 hours",
+        "24 hours"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "q13",
+      "question": "What is the company policy on cryptocurrency payments?",
+      "relevant_documents": [],
+      "evidence": [],
+      "expected_answer_contains": [],
+      "answerable": false
+    },
+    {
+      "id": "q14",
+      "question": "Who is the chief executive officer?",
+      "relevant_documents": [],
+      "evidence": [],
+      "expected_answer_contains": [],
+      "answerable": false
+    }
+  ]
+}

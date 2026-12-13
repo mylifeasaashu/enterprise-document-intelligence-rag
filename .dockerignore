@@ -1,0 +1,9 @@
+.git
+.env
+**/__pycache__
+**/node_modules
+frontend
+backend/tests
+backend/data
+data/uploads
+data/vector_store

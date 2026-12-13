@@ -1,0 +1,12 @@
+.env
+__pycache__/
+.pytest_cache/
+venv/
+node_modules/
+frontend/dist/
+frontend/.e2e.mjs
+data/uploads/*
+data/vector_store/
+backend/data/
+*.db
+!data/uploads/.gitkeep
